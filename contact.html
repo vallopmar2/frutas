@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | Fruits Shop</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  </head>
+  <body class="has-background-white-ter has-text-dark">
+    <nav class="navbar is-white" role="navigation" aria-label="main navigation">
+      <div class="container is-fluid">
+        <div class="navbar-brand">
+          <a class="navbar-item" href="index.html#home" aria-label="Bulma home">
+            <span class="tag is-primary is-rounded mr-2" aria-hidden="true">B</span>
+            <strong class="has-text-primary is-size-4">bulma</strong>
+          </a>
+        </div>
+
+        <div class="navbar-menu is-active">
+          <div class="navbar-end">
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="index.html#home">Home</a>
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="index.html#fruits">Fruits</a>
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="index.html#service">Service</a>
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="contact.html" aria-current="page">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section pr-0">
+        <div class="container is-fluid pr-2">
+          <h1 class="title is-2 has-text-black mt-4 mb-0">Contact Us</h1>
+          <div class="columns is-vcentered">
+            <div class="column is-6">
+              <form>
+                <div class="field">
+                  <label class="is-sr-only" for="name">Name</label>
+                  <div class="control">
+                    <input class="input is-static has-text-dark" id="name" name="name" type="text" placeholder="Name" autocomplete="name">
+                  </div>
+                  <hr class="my-0 has-background-black">
+                </div>
+
+                <div class="field">
+                  <label class="is-sr-only" for="phone">Phone Name</label>
+                  <div class="control">
+                    <input class="input is-static has-text-dark" id="phone" name="phone" type="tel" placeholder="Phone Name" autocomplete="tel">
+                  </div>
+                  <hr class="my-0 has-background-black">
+                </div>
+
+                <div class="field">
+                  <label class="is-sr-only" for="email">Email</label>
+                  <div class="control">
+                    <input class="input is-static has-text-dark" id="email" name="email" type="email" placeholder="Email" autocomplete="email">
+                  </div>
+                  <hr class="my-0 has-background-black">
+                </div>
+
+                <div class="field">
+                  <label class="is-sr-only" for="description">Description</label>
+                  <div class="control">
+                    <textarea class="textarea has-background-white has-text-dark" id="description" name="description" rows="5" placeholder="Description"></textarea>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <div class="column is-6 is-flex is-justify-content-flex-end is-align-items-center">
+              <img class="is-block mr-2" src="./img/orange-dish.png" width="340" alt="Slices of citrus fruit on a white dish">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

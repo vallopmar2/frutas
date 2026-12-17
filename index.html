@@ -1,0 +1,76 @@
+<!DOCTYPE>
+<html lang="en" data-theme="light">
+  <head>
+
+    <!-- Usar codificación de caracteres UTF-8. -->
+    <meta charset="utf-8">
+
+    <!-- Bulma necesita una etiqueta meta viewport adaptable. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Puedes usar el título que quieras. -->
+    <title>Fruits Shop</title>
+
+    <!-- Usa Bulma obteniendo el archivo mediante CDN o, si lo prefieres, descargándolo. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+    <!-- 
+      ## Font Awesome ##
+
+      Queremos usar iconos de Font Awesome con Bulma, así que los cargamos aquí.
+      Es opcional: puedes prescindir de los iconos o usar los tuyos.
+    -->
+    <script defer src="https://use.fontawesome.com/releases/v5.0.0/js/all.js"></script>
+
+  </head>
+  <body class="has-background-white-ter has-text-dark">
+    <nav class="navbar is-white" role="navigation" aria-label="main navigation">
+      <div class="container is-fluid">
+        <div class="navbar-brand">
+          <a class="navbar-item" href="#home" aria-label="Bulma home">
+            <span class="tag is-primary is-rounded mr-2" aria-hidden="true">B</span>
+            <strong class="has-text-primary is-size-4">bulma</strong>
+          </a>
+        </div>
+
+        <div class="navbar-menu is-active">
+          <div class="navbar-end">
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="#home">Home</a>
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="#fruits">Fruits</a>
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="#service">Service</a>
+            <a class="navbar-item has-text-dark has-text-weight-semibold" href="contact.html">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero is-fullheight-with-navbar has-background-white-ter" id="home">
+      <div class="hero-body">
+        <div class="container">
+          <div class="columns is-vcentered is-variable is-8">
+            <div class="column is-6">
+              <div class="intro-copy">
+                <h1 class="title is-1 has-text-black">Welcome to Our Fruits Shop</h1>
+                <p class="subtitle is-5 has-text-grey-dark">
+                  Discover a world of fresh, hand-picked fruits delivered straight to your door.
+                  Taste the sunshine in every bite with our seasonal selection of nature's finest.
+                  Quality, flavor, and freshness—just the way you like it.
+                </p>
+                <div class="buttons">
+                  <a class="button is-danger is-medium" href="#fruits">SHOP NOW</a>
+                  <a class="button is-black is-medium" href="contact.html">CONTACT US</a>
+                </div>
+              </div>
+            </div>
+            <div class="column is-6">
+              <figure class="image fruit-image">
+                <img src="./img/slide-img.png" alt="A plate of fresh sliced fruit">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </body>
+</html>
